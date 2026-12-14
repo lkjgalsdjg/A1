@@ -1,1 +1,2 @@
 https://www.kdocs.cn/l/cp5Rd30UyJjr
+supabase_psw：leBYMaTI09bEI6Wc
